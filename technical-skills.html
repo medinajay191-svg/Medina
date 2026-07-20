@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Portfolio | Medina Jaylord</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1f2937;
+            --bg-light: #f8fafc;
+            --white: #e5e4e9;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: url('https://www.transparenttextures.com/patterns/gplay.png'), var(--bg-light);
+            background-attachment: fixed;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        h1 { color: var(--primary-color); border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+        .skill-section { margin-top: 40px; }
+        .skill-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 20px;
+        }
+        h3 { margin-top: 0; color: #1e293b; }
+        .placeholder-img {
+            background: #f1f5f9;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            color: #94a3b8;
+            margin: 15px 0;
+            border: 1px dashed #cbd5e1;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+            transition: transform 0.3s ease;
+            background: #f8fafc;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="cvs.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to CV</a>
+        
+        <h1>Technical Design Portfolio</h1>
+        <p>Detailed overview of technical proficiencies in engineering design and automation.</p>
+
+        <div class="skill-section">
+            <div class="skill-card">
+                <h3><i class="fas fa-pencil-ruler"></i> AutoCAD & 2D/3D Modeling</h3>
+                <p>Proficient in creating detailed technical drawings, floor plans, and electrical schematics. Experience includes:</p>
+                <ul>
+                    <li>Developing precise 2D blueprints for residential electrical layouts.</li>
+                    <li>Creating 3D components for hardware prototypes.</li>
+                    <li>Layer management and standardized annotation for engineering compliance.</li>
+                </ul>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="images/autocad-sample1.jpg" alt="Residential Electrical Layout">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/autocad-sample2.jpg" alt="3D Prototype Modeling">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/autocad-sample3.jpg" alt="Technical Schematic">
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-microchip"></i> PLC Programming & Automation</h3>
+                <p>Knowledgeable in Programmable Logic Controllers (PLC) for industrial automation tasks:</p>
+                <ul>
+                    <li>Ladder Logic programming for sequence control.</li>
+                    <li>Interfacing sensors and actuators with PLC modules.</li>
+                    <li>Simulation of assembly line automation and sorting systems.</li>
+                </ul>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="images/plc-logic1.jpg" alt="Ladder Logic Diagram">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/plc-setup.jpg" alt="PLC Hardware Setup">
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-charging-station"></i> Circuit Design & Electronics</h3>
+                <p>Designing and prototyping electronic circuits using modern simulation tools:</p>
+                <ul>
+                    <li>PCB Layout design and component selection.</li>
+                    <li>Circuit simulation using Proteus and LTSpice.</li>
+                    <li>Hands-on experience with breadboarding and soldering hardware prototypes.</li>
+                </ul>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="images/circuit-design.jpg" alt="PCB Layout Design">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/circuit-sim.jpg" alt="Simulation Results">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
